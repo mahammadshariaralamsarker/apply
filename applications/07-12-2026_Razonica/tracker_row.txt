@@ -1,0 +1,1 @@
+﻿2026-12-07 | Job application | Razonica | Full-Stack Developer | https://wellfound.com/jobs/5067359-full-stack-engineer-backend-frontend-postgres-devops | Job portal | Applied / sent | 2026-12-17 | Experience: 1.5+ years (2+ preferred, Full-time) | Location: Remote Worldwide | Salary: INR 4.5–6 lakh | Stack: Next.js, React, Node.js, Express, PostgreSQL, Docker, AWS

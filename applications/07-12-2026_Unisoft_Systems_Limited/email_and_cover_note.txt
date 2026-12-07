@@ -1,0 +1,22 @@
+To: career@smartbd.com
+Subject: Application for Full-Stack Software Engineer
+
+--- Email Body ---
+
+Dear Hiring Manager,
+
+I am writing to express my interest in the Full-Stack Software Engineer position at Unisoft Systems Limited (a concern of Smart Technologies BD Ltd.). With 2 years of production experience in full-stack and frontend engineering, I am eager to bring my technical skills to your team in Mirpur, Dhaka.
+
+Currently, I am working as a Web Developer at E-Learning and Earning Ltd., where I build scalable web interfaces using React, Next.js, TypeScript, and Tailwind CSS, while optimizing Core Web Vitals and integrating RESTful APIs. Previously, as a Backend & Full-Stack Developer at Softvence (Betopia Group), I engineered full-stack features, RBAC systems, and JWT-authenticated RESTful APIs using Node.js, NestJS, Express.js, PostgreSQL, and MongoDB, alongside Docker containerization and Git workflows.
+
+I have attached my resume for your review. You can also explore my work and technical profile through the links below:
+- Portfolio: https://shariaralam.me/
+- GitHub: https://github.com/mahammadshariaralamsarker
+
+Thank you for your time and consideration. I look forward to the opportunity to discuss how I can contribute to Unisoft Systems Limited.
+
+Best regards,
+Mahammad Shariar Alam Sarker
+Dhaka, Bangladesh
+Phone: +880 1518-788918
+Email: mahammadshariaralam@gmail.com

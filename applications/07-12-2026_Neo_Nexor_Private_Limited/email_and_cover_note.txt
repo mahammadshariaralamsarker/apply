@@ -1,0 +1,21 @@
+To: info@neonexor.com
+Subject: Application for Full-Stack Developer
+
+--- Email Body ---
+
+Dear Hiring Team,
+
+I am excited to apply for the Full-Stack Developer position at Neo Nexor Private Limited. With 2 years of hands-on production experience building full-stack and data-driven web applications in Dhaka, I am confident in my ability to contribute effectively to your development team on-site at Mohakhali DOHS.
+
+My core technical stack includes React.js, Next.js (App Router), TypeScript, Tailwind CSS, and Redux Toolkit on the frontend, paired with Node.js, Express.js, NestJS, PostgreSQL, and MongoDB on the backend. During my tenure at Softvence (Betopia Group) and E-Learning and Earning Ltd., I have delivered production-ready dashboards, RESTful APIs, role-based access control (RBAC) systems, and performance-optimized interfaces. Outside of work, I have also built full-stack platforms such as Medi-Mart and Bike-Management.
+
+Please find my updated CV attached. You can view my portfolio and code repositories here:
+- Portfolio: https://shariaralam.me/
+- GitHub: https://github.com/mahammadshariaralamsarker
+
+Thank you for considering my application. I would welcome the chance to discuss my background further.
+
+Sincerely,
+Mahammad Shariar Alam Sarker
+Phone: +880 1518-788918
+Email: mahammadshariaralam@gmail.com

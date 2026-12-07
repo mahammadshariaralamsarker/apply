@@ -1,0 +1,20 @@
+Apply Link: https://www.liventech.in/careers
+Attachment: Resume_Shariar_Alam_LivenTech_Frontend.pdf
+
+--- Cover Letter / Note ---
+
+Dear Hiring Team,
+
+I am writing to apply for the Frontend Developer (React / Next.js) position at Liven Tech. With 2 years of production experience building high-performance, responsive web applications using React, Next.js, TypeScript, HTML5, and CSS3, I am excited about the opportunity to contribute to your team in Dhaka or remotely.
+
+Currently, at E-Learning and Earning Ltd., I develop scalable frontend interfaces and modular web components using React, Next.js (App Router), TypeScript, and Tailwind CSS, while optimizing Core Web Vitals (INP, CLS, LCP) and integrating RESTful APIs. Previously, at Softvence (Betopia Group), I worked on data-intensive React/Next.js client dashboards alongside backend RESTful APIs. You can also explore my live full-stack projects, Medi-Mart and Bike-Management, via my portfolio and GitHub.
+
+Portfolio: https://shariaralam.me/
+GitHub: https://github.com/mahammadshariaralamsarker
+
+Thank you for your time and consideration. I look forward to hearing from you.
+
+Best regards,
+Mahammad Shariar Alam Sarker
+Phone: +880 1518-788918
+Email: mahammadshariaralam@gmail.com

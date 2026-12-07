@@ -1,0 +1,19 @@
+Apply Link: https://wellfound.com/jobs/4980159-frontend-engineer
+Attachment: Resume_Shariar_Alam_SimbianAI_Frontend.pdf
+
+--- Note to Recruiter (Wellfound) ---
+
+Hi Simbian AI Team,
+
+I am excited to apply for the Frontend Engineer role. I have 2 years of production experience building scalable, data-driven web applications using React, TypeScript, Tailwind CSS, Shadcn UI, and Next.js.
+
+At E-Learning and Earning Ltd. and Softvence (Betopia Group), I have delivered modular React/Next.js interfaces, complex client dashboards, Redux Toolkit state management, and RESTful API integrations while optimizing Core Web Vitals (INP, CLS, LCP). I also built Medi-Mart and Bike-Management end-to-end using React, TypeScript, Tailwind CSS, and Redux Toolkit.
+
+Portfolio: https://shariaralam.me/
+GitHub: https://github.com/mahammadshariaralamsarker
+
+I would love to bring my frontend engineering experience to your remote team.
+
+Best regards,
+Mahammad Shariar Alam Sarker
+mahammadshariaralam@gmail.com | +880 1518-788918

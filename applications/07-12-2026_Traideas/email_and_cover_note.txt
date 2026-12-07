@@ -1,0 +1,24 @@
+To: hr@traideas.com
+Subject: Application for Junior Software Engineer – Mahammad Shariar Alam Sarker
+Career Page: https://www.traideas.com/careers/
+Attachment: Resume_Shariar_Alam_Traideas_Junior_SE.pdf
+
+--- Email Body ---
+
+Dear Hiring Team,
+
+I am writing to express my interest in the Junior Software Engineer position at Traideas. With 2 years of hands-on production experience in React, Next.js, TypeScript, Node.js, and RESTful APIs, along with practical workflow automation experience using n8n, I am eager to contribute to your engineering team.
+
+At E-Learning and Earning Ltd., I build modular frontend applications with React, Next.js, and TypeScript, focusing on clean architecture and Core Web Vitals optimization. Previously, as a Backend & Full-Stack Developer at Softvence (Betopia Group), I built RESTful APIs, role-based access control (RBAC) systems, and JWT authentication using Node.js, Express.js, NestJS, PostgreSQL, and MongoDB. I am also pursuing my BSc (Hons) in Computer Science and Engineering at the Institute of Science and Technology (IST) and have solved 200+ algorithmic problems on Codeforces and HackerRank.
+
+Please find my updated resume attached. You can review my live projects and repositories below:
+- Portfolio: https://shariaralam.me/
+- GitHub: https://github.com/mahammadshariaralamsarker
+
+Thank you for your consideration. I look forward to the opportunity to discuss how I can contribute to Traideas.
+
+Best regards,
+Mahammad Shariar Alam Sarker
+Dhaka, Bangladesh
+Phone: +880 1518-788918
+Email: mahammadshariaralam@gmail.com

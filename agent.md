@@ -10,9 +10,9 @@ Whenever the user provides a Job Circular, Job Description (JD), or company targ
 - Identify the top 8–12 technical keywords and core requirements from the JD (e.g., Next.js, React, NestJS, Node.js, PostgreSQL, MongoDB, Docker, TypeScript, REST APIs, CI/CD).
 
 ### 2. Create Dedicated Company Output Folder
-- Create a dedicated date-wise folder named `applications/YYYY-MM-DD_<Company_Name_With_Underscores>/` (e.g., `applications/2026-12-07_Unisoft_Systems_Limited/`) so folders are organized chronologically (sort descending by date to keep the current date at the top).
+- Create a dedicated date-wise folder named `applications/DD-MM-YYYY_<Company_Name_With_Underscores>/` (e.g., `applications/07-12-2026_Unisoft_Systems_Limited/`).
 - Save **all** generated files for that specific application inside this folder.
-- **Follow-up Messages:** If writing a follow-up email/SMS for an existing company application, create a subfolder inside that company's folder named `YYYY-MM-DD_followup/` (e.g., `applications/2026-12-07_Unisoft_Systems_Limited/2026-12-14_followup/followup.txt`) and save the follow-up message there.
+- **Follow-up Messages:** If writing a follow-up email/SMS for an existing company application, create a subfolder inside that company's folder named `DD-MM-YYYY_followup/` (e.g., `applications/07-12-2026_Unisoft_Systems_Limited/14-12-2026_followup/followup.txt`) and save the follow-up message there.
 
 ### 3. Tailor a Strict 1-Page ATS-Friendly Resume
 - Read `master-resume.md` as the single source of truth. **Never invent fake companies, degrees, job titles, or fabricated metrics.**

@@ -1,0 +1,22 @@
+Portal Apply Link: https://techntalents.com/job-apply/62HgNg%3D%3D
+To (Direct Enquiry): sscl@spectrum-bd.com
+Subject: Application for Full-Stack Software Engineer – Mahammad Shariar Alam Sarker
+
+--- Email Body ---
+
+Dear Hiring Team,
+
+I have applied for the Full-Stack Software Engineer position at Spectrum Software & Consulting via the application portal and wanted to share my profile directly as well. My 2 years of production experience align closely with your required stack: React, Next.js, Node.js, Express, and PostgreSQL.
+
+At Softvence (Betopia Group), I worked as a Backend & Full-Stack Developer building full-stack features, RESTful APIs, and RBAC systems with Node.js, Express, NestJS, TypeScript, PostgreSQL, and MongoDB to support React/Next.js dashboards. Currently, at E-Learning and Earning Ltd., I focus on building scalable, performance-optimized React and Next.js applications. I have also built end-to-end projects like Medi-Mart and Bike-Management using this exact stack.
+
+I have attached my CV for your reference. You can review my portfolio and repositories here:
+- Portfolio: https://shariaralam.me/
+- GitHub: https://github.com/mahammadshariaralamsarker
+
+Thank you for your time, and I look forward to discussing how my experience fits your team.
+
+Best regards,
+Mahammad Shariar Alam Sarker
+Phone: +880 1518-788918
+Email: mahammadshariaralam@gmail.com

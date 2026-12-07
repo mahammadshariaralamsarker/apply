@@ -1,0 +1,21 @@
+To: recruitment@mentors.com.bd
+Subject: Application for Software Engineer Position
+
+--- Email Body ---
+
+Dear Recruitment Team,
+
+I am writing to apply for the Software Engineer position at Mentors' in Kalabagan, Dhaka. With 2 years of industry experience in frontend and full-stack software engineering, I am eager to contribute to your engineering team.
+
+In my current role at E-Learning and Earning Ltd., I develop modular web components and high-performance applications using React, Next.js, TypeScript, and Tailwind CSS. Previously, at Softvence (Betopia Group), I built and integrated RESTful APIs, RBAC systems, and JWT authentication using Node.js, NestJS, Express, PostgreSQL, and MongoDB. Additionally, I have solved 200+ algorithmic problems on Codeforces and HackerRank in C, C++, JavaScript, and TypeScript.
+
+Please find my resume attached for your review. You can also check my work via the links below:
+- Portfolio: https://shariaralam.me/
+- GitHub: https://github.com/mahammadshariaralamsarker
+
+Thank you for your time and consideration. I look forward to the opportunity for an interview.
+
+Best regards,
+Mahammad Shariar Alam Sarker
+Phone: +880 1518-788918
+Email: mahammadshariaralam@gmail.com

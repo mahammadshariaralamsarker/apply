@@ -1,0 +1,22 @@
+To: hr@smart-lab.biz, srahman@smart-lab.biz
+Subject: Application for Junior Programmer – Mahammad Shariar Alam Sarker
+
+--- Email Body ---
+
+Dear Hiring Manager,
+
+I am writing to apply for the Junior Programmer position at Smart Lab in Dhaka. I have 2 years of professional software development experience, along with a strong foundation in algorithmic problem-solving and full-stack web technologies.
+
+I have solved 200+ algorithmic problems across Codeforces and HackerRank using C, C++, JavaScript, and TypeScript. Professionally, I have worked at E-Learning and Earning Ltd. and Softvence (Betopia Group), developing scalable web applications, RESTful APIs, and database-driven features using React, Next.js, TypeScript, Node.js, NestJS, Express.js, PostgreSQL, and MongoDB. I am also pursuing my BSc (Hons) in Computer Science and Engineering at the Institute of Science and Technology (IST).
+
+I have attached my CV for your consideration. My relevant links are below:
+- Portfolio: https://shariaralam.me/
+- GitHub: https://github.com/mahammadshariaralamsarker
+
+Thank you for your time. I look forward to hearing from you regarding the next steps.
+
+Best regards,
+Mahammad Shariar Alam Sarker
+Dhaka, Bangladesh
+Phone: +880 1518-788918
+Email: mahammadshariaralam@gmail.com
