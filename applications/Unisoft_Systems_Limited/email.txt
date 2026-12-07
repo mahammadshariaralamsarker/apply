@@ -1,0 +1,21 @@
+To: career@smartbd.com
+Subject: Application for Full-Stack Software Engineer
+Attachment: Mahammad_Shariar_Alam_Sarker_Resume.pdf
+
+Dear Hiring Team,
+
+I am writing to apply for the Full-Stack Software Engineer position at Unisoft Systems Limited (Smart Technologies BD Ltd). I have 2 years of production experience building scalable web applications and RESTful APIs using React, Next.js, TypeScript, Node.js, NestJS, PostgreSQL, and MongoDB.
+
+Currently, I work as a Web Developer at E-Learning and Earning Ltd., focusing on full-stack web platforms, dashboard integrations, and performance optimization. Previously, I served as a Backend Developer at Softvence, where I engineered NestJS/Node.js microservices, implemented JWT/RBAC authentication, and managed Dockerized deployments on Linux VPS environments.
+
+You can review my work and live projects here:
+- Portfolio: https://shariaralam.me/
+- GitHub: https://github.com/mahammadshariaralamsarker
+- LinkedIn: https://www.linkedin.com/in/mahammad-shariar-alam-sarker-istian
+- Live Project (Medi-Mart): https://medi-mart-client-nine.vercel.app/
+
+My resume is attached for your review. I would welcome the opportunity to discuss how I can contribute to your team in Shewrapara, Mirpur, Dhaka.
+
+Best regards,
+Mahammad Shariar Alam Sarker
++880 1518-788918
